@@ -1,0 +1,48 @@
+{
+  "include": ["/home/owl-dev/.config/waybar/extra.jsonc"],
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "margin-top": 6,
+  "margin-left": 10,
+  "margin-right": 10,
+  "reload_style_on_change": true,
+
+  "modules-left": ["custom/launcher", "custom/files", "hyprland/workspaces"],
+  "modules-center": ["clock"],
+  "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "tray", "custom/settings", "custom/power"],
+
+  "custom/launcher": {
+    "format": " ",
+    "tooltip": false,
+    "on-click": "pkill wofi || wofi --show drun"
+  },
+  "custom/settings": {
+    "format": "\uF013",
+    "tooltip": false,
+    "on-click": "env XDG_CURRENT_DESKTOP=GNOME gnome-control-center"
+  },
+
+  "hyprland/workspaces": { "format": "{id}", "on-click": "activate" },
+  "clock": { "format": "{:%a %d %b  %H:%M}" },
+  "cpu": { "format": "\uF2DB  {usage}%" },
+  "memory": { "format": "\uDB80\uDF5B  {percentage}%" },
+  "battery": {
+    "format": "{icon}  {capacity}%",
+    "format-charging": "\uF0E7  {capacity}%",
+    "format-icons": ["\uF244", "\uF243", "\uF242", "\uF241", "\uF240"],
+    "states": { "warning": 25, "critical": 12 }
+  },
+  "network": {
+    "format-wifi": "\uF1EB  {essid}",
+    "format-ethernet": "\uF0AC  cable",
+    "format-disconnected": "\uF071  sin red"
+  },
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "\uF026  mute",
+    "format-icons": { "default": ["\uF027", "\uF028"] },
+    "on-click": "pavucontrol"
+  },
+  "tray": { "spacing": 8 }
+}

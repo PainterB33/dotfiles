@@ -1,0 +1,54 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+palette = "dracula"
+add_newline = true
+format = "$directory$git_branch$git_status$python$java$nodejs$cmd_duration$line_break$character"
+
+[palettes.dracula]
+comment = "#6272a4"
+cyan    = "#8be9fd"
+green   = "#50fa7b"
+orange  = "#ffb86c"
+pink    = "#ff79c6"
+purple  = "#a3be8c"
+red     = "#ff5555"
+yellow  = "#f1fa8c"
+
+[character]
+success_symbol = "[❯](bold purple)"
+error_symbol   = "[❯](bold red)"
+
+[directory]
+style = "bold cyan"
+truncation_length = 3
+truncation_symbol = "…/"
+read_only = " \uF023"
+
+[git_branch]
+symbol = "\uE0A0 "
+style  = "bold pink"
+format = "on [$symbol$branch]($style) "
+
+[git_status]
+style  = "bold orange"
+format = '([\[$all_status$ahead_behind\]]($style) )'
+
+[python]
+symbol = "\uE73C "
+style  = "yellow"
+format = '[$symbol$version]($style) '
+
+[java]
+symbol = "\uE738 "
+style  = "red"
+format = '[$symbol$version]($style) '
+
+[nodejs]
+symbol = "\uE718 "
+style  = "green"
+format = '[$symbol$version]($style) '
+
+[cmd_duration]
+min_time = 2000
+style    = "comment"
+format   = "took [$duration]($style) "

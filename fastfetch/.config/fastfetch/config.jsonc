@@ -1,0 +1,69 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty-direct",
+    "source": "/home/owl-dev/Pictures/logo.png",
+    "width": 24,
+    "padding": {
+      "top": 1,
+      "right": 3
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "color": {
+      "keys": "38;2;255;121;198",
+      "title": "38;2;163;190;140",
+      "separator": "38;2;98;114;164"
+    }
+  },
+  "modules": [
+    "title",
+    "break",
+    {
+      "type": "os",
+      "key": "\uf31b  OS"
+    },
+    {
+      "type": "kernel",
+      "key": "\uf013  Kernel"
+    },
+    {
+      "type": "de",
+      "key": "\uf108  DE"
+    },
+    {
+      "type": "shell",
+      "key": "\uf120  Shell"
+    },
+    {
+      "type": "terminal",
+      "key": "\uf489  Terminal"
+    },
+    {
+      "type": "cpu",
+      "key": "\uf2db  CPU"
+    },
+    {
+      "type": "gpu",
+      "key": "\uf26c  GPU"
+    },
+    {
+      "type": "memory",
+      "key": "\udb80\udf5b  RAM"
+    },
+    {
+      "type": "disk",
+      "key": "\uf0a0  Disco"
+    },
+    {
+      "type": "uptime",
+      "key": "\uf017  Uptime"
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "circle"
+    }
+  ]
+}

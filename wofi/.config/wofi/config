@@ -1,0 +1,9 @@
+width=480
+height=360
+location=center
+show=drun
+prompt=Buscar...
+allow_images=true
+image_size=28
+no_actions=true
+insensitive=true

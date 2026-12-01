@@ -1,0 +1,16 @@
+image=/home/owl-dev/Pictures/wallpapers/fondo.jpg
+scaling=fill
+color=282a36
+inside-color=282a36ee
+ring-color=a3be8c
+line-color=00000000
+key-hl-color=bd93f9
+bs-hl-color=ff5555
+ring-ver-color=8be9fd
+ring-wrong-color=ff5555
+text-color=f8f8f2
+indicator-radius=90
+indicator-thickness=8
+indicator-idle-visible
+ignore-empty-password
+show-failed-attempts

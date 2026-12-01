@@ -1,0 +1,18 @@
+{
+  "image#launcher": {
+    "path": "/home/owl-dev/Pictures/logo.png",
+    "size": 22,
+    "tooltip": false,
+    "on-click": "pkill wofi || wofi --show drun"
+  },
+  "custom/files": {
+    "format": "\uF07B",
+    "tooltip": false,
+    "on-click": "nautilus"
+  },
+  "custom/power": {
+    "format": "\uF011",
+    "tooltip": false,
+    "on-click": "/home/owl-dev/.local/bin/powermenu.sh"
+  }
+}
