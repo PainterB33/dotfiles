@@ -39,3 +39,8 @@ source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
 source /usr/share/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 eval "$(starship init zsh)"
 fastfetch
+
+dotsave() {
+  cd ~/dotfiles && git add -A && git commit -m "${1:-actualización}" && git push
+  cd - > /dev/null
+}
