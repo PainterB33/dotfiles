@@ -1,5 +1,5 @@
 {
-  "include": ["/home/owl-dev/.config/waybar/extra.jsonc"],
+  "include": ["~/.config/waybar/extra.jsonc"],
   "layer": "top",
   "position": "top",
   "height": 34,
@@ -8,15 +8,10 @@
   "margin-right": 10,
   "reload_style_on_change": true,
 
-  "modules-left": ["custom/launcher", "custom/files", "hyprland/workspaces"],
+  "modules-left": ["image#launcher", "custom/files", "hyprland/workspaces"],
   "modules-center": ["clock"],
   "modules-right": ["pulseaudio", "network", "cpu", "memory", "battery", "tray", "custom/settings", "custom/power"],
 
-  "custom/launcher": {
-    "format": " ",
-    "tooltip": false,
-    "on-click": "pkill wofi || wofi --show drun"
-  },
   "custom/settings": {
     "format": "\uF013",
     "tooltip": false,

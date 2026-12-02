@@ -90,7 +90,6 @@ window#waybar { background: transparent; color: #f8f8f2; }
   padding: 6px 12px;
   margin: 0 3px;
   border-radius: 10px;
-  background-image: url("file:///home/owl-dev/Pictures/logo.png");
   background-repeat: no-repeat;
   background-position: center;
   background-size: contain;

@@ -1,6 +1,6 @@
 {
   "image#launcher": {
-    "path": "/home/owl-dev/Pictures/logo.png",
+    "exec": "printf '%s\\n' \"$HOME/Pictures/logo.png\"",
     "size": 22,
     "tooltip": false,
     "on-click": "pkill wofi || wofi --show drun"
@@ -13,6 +13,6 @@
   "custom/power": {
     "format": "\uF011",
     "tooltip": false,
-    "on-click": "/home/owl-dev/.local/bin/powermenu.sh"
+    "on-click": "$HOME/.local/bin/powermenu.sh"
   }
 }
